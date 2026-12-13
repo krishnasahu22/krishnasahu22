@@ -8,7 +8,6 @@ B.Tech Student in Artificial Intelligence & Data Science
  Currently learning:
 - Machine Learning
 - Deep Learning
-- Generative AI
 - Python
 - React.js
 
