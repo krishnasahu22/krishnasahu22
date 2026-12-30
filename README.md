@@ -1,50 +1,45 @@
-# Hi , I'm Krishna
+# Hi there, I'm Krishna Sahu 👋
 
-##  About Me
-B.Tech Student in Artificial Intelligence & Data Science
+### Building Intelligent Solutions with AI & Data.
 
- Passionate about AI, Machine Learning, and Data Science.
+## ⌨️ About Me
 
- Currently learning:
-- Machine Learning
-- Deep Learning
-- Python
-- React.js
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=24&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=AI%2FML%20Engineer%3BBuilding%20Intelligent%20Solutions%20with%20AI%20%26%20Data." alt="Typing SVG" />
+  </a>
+</p>
 
- Goal
-Become an AI Engineer and build impactful AI Agent.
+## 🤝 Connect with me
+
+<p align="center">
+    
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishnasahu22)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/krishnasahu2209)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Krishnasahu9446@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://krishna-portfolio-22.vercel.app)
+</p>
+
+## 💡 Top Languages
+
+<p align="center">
+  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=krishnasahu22&layout=donut&theme=transparent&hide_border=true" alt="Top Languages" />
+</p>
+
+## 🔥 Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=krishnasahu22&theme=tokyonight&hide_border=true&border_radius=15" alt="Streak Stats" />
+</p>
+
+## 📈 Activity Graph
+
+<p align="center">
+  <a href="https://github.com/krishnasahu22">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=krishnasahu22&custom_title=Activity%20Graph&bg_color=0d1117&color=58A6FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph">
+  </a>
+</p>
 
 ---
 
-## Tech Stack
-
-Programming Languages
-- Python
-- JavaScript
-- HTML
-- CSS
-- React.js
-- Node.js
-- Express.js
-- MySQL
-
-AI/ML
-- TensorFlow
-- Scikit-learn
-- Pandas
-- NumPy
-
-Tools
-- Git
-- GitHub
-- VS Code
-
-
-
-##  Connect with Me
-
-LinkedIn:
-www.linkedin.com/in/krishnasahu2209
-
-Email:
-krishnasahu9446@gmail.com
+<p align="center">⭐ From <a href="https://github.com/krishnasahu22">krishnasahu22</a> with love</p>
