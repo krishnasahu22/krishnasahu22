@@ -1,45 +1,33 @@
-# Hi there, I'm Krishna Sahu 👋
-
-### Building Intelligent Solutions with AI & Data.
-
-## ⌨️ About Me
-
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=24&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=AI%2FML%20Engineer%3BBuilding%20Intelligent%20Solutions%20with%20AI%20%26%20Data." alt="Typing SVG" />
-  </a>
-</p>
-
-## 🤝 Connect with me
-
-<p align="center">
-    
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishnasahu22)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/krishnasahu2209)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Krishnasahu9446@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://krishna-portfolio-22.vercel.app)
-</p>
-
-## 💡 Top Languages
-
-<p align="center">
-  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=krishnasahu22&layout=donut&theme=transparent&hide_border=true" alt="Top Languages" />
-</p>
-
-## 🔥 Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=krishnasahu22&theme=tokyonight&hide_border=true&border_radius=15" alt="Streak Stats" />
-</p>
-
-## 📈 Activity Graph
-
-<p align="center">
+<p>
   <a href="https://github.com/krishnasahu22">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=krishnasahu22&custom_title=Activity%20Graph&bg_color=0d1117&color=58A6FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=krishnasahu22&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155744657%3Fu%3D0e34f88abaeb472a13115eb7dacd439f44f6ce81%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=krishnasahu22&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155744657%3Fu%3D0e34f88abaeb472a13115eb7dacd439f44f6ce81%26v%3D4&amp;mode=light" alt="krishnasahu22 — Architectural Blueprint CAD" width="100%"></picture>
   </a>
 </p>
 
----
+<p>
+  <a href="https://github.com/krishnasahu22"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=krishnasahu22&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=krishnasahu22&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@krishnasahu22" height="32"></picture></a>
+  <a href="https://github.com/krishnasahu22/GroundVision-ML"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=krishnasahu22&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=GroundVision-ML&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=krishnasahu22&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=GroundVision-ML&amp;mode=light" alt="GroundVision-ML" height="32"></picture></a>
+  <a href="https://github.com/krishnasahu22?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=krishnasahu22&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=krishnasahu22&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-<p align="center">⭐ From <a href="https://github.com/krishnasahu22">krishnasahu22</a> with love</p>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=krishnasahu22&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=krishnasahu22&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
+
+<p>
+  <a href="https://github.com/krishnasahu22/GroundVision-ML"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=krishnasahu22&amp;skin=blueprint-cad&amp;i=0&amp;r=GroundVision-ML&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=krishnasahu22&amp;skin=blueprint-cad&amp;i=0&amp;r=GroundVision-ML&amp;mode=light" alt="GroundVision-ML" width="49%"></picture></a>&nbsp;<a href="https://github.com/krishnasahu22/ScreenGuard-AI-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=krishnasahu22&amp;skin=blueprint-cad&amp;i=1&amp;r=ScreenGuard-AI-&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=krishnasahu22&amp;skin=blueprint-cad&amp;i=1&amp;r=ScreenGuard-AI-&amp;mode=light" alt="ScreenGuard-AI-" width="49%"></picture></a>
+</p>
+
+<p>
+  <a href="https://github.com/krishnasahu22/omnidoc-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=krishnasahu22&amp;skin=blueprint-cad&amp;i=2&amp;r=omnidoc-ai&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=krishnasahu22&amp;skin=blueprint-cad&amp;i=2&amp;r=omnidoc-ai&amp;mode=light" alt="omnidoc-ai" width="49%"></picture></a>&nbsp;<a href="https://github.com/krishnasahu22/Krishna-Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=krishnasahu22&amp;skin=blueprint-cad&amp;i=3&amp;r=Krishna-Portfolio&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=krishnasahu22&amp;skin=blueprint-cad&amp;i=3&amp;r=Krishna-Portfolio&amp;mode=light" alt="Krishna-Portfolio" width="49%"></picture></a>
+</p>
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=krishnasahu22&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=krishnasahu22&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
+
+<p>
+  <a href="https://github.com/krishnasahu22"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=krishnasahu22&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=krishnasahu22&amp;skin=blueprint-cad&amp;mode=light" alt="krishnasahu22's contribution space shooter" width="100%"></picture></a>
+</p>
+
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=krishnasahu22">GitSkins</a></sub>
